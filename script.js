@@ -45,12 +45,12 @@ document.addEventListener('DOMContentLoaded', () => {
     drawCanvas();
     audioPlayer = document.getElementById('audioPlayer');
 
-    document.getElementById('canvas').addEventListener('mousedown', () => {
+    document.getElementById('canvas').addEventListener('pointerdown', () => {
         drawCanvas(true);
         playRandomSugoi();
     });
-    document.getElementById('canvas').addEventListener('mouseup', () => {
-        drawCanvas(false);
+    document.getElementById('canvas').addEventListener('pointerup', () => {
+        window.setTimeout(() => drawCanvas(false), 100);
     });
 });
 
